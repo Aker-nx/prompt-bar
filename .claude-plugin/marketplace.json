@@ -1,0 +1,6 @@
+{
+  "name": "prompt-bar",
+  "description": "The prompt-bar mod for Claude Code",
+  "owner": { "name": "prompt-bar" },
+  "plugins": [{ "name": "prompt-bar", "source": "./" }]
+}
